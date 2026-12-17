@@ -1,0 +1,43 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.formyl/mcp",
+  "title": "formyl",
+  "description": "Observability and evaluation for teams building agents",
+  "websiteUrl": "https://formyl.ai/docs/mcp",
+  "version": "0.1.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "@formyl/mcp",
+      "version": "0.1.1",
+      "runtimeHint": "npx",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        {
+          "name": "FORMYL_API_KEY",
+          "description": "An API key, which acts in its own workspace only. Without one, the server uses the CLI's saved sign-in",
+          "isSecret": true
+        },
+        {
+          "name": "FORMYL_WORKSPACE",
+          "description": "The workspace (public ID or slug) a call uses when it names none"
+        },
+        {
+          "name": "FORMYL_WORKSPACE_LOCK",
+          "description": "1 or true keeps the server to FORMYL_WORKSPACE: a call naming another is refused",
+          "choices": ["1", "true"]
+        },
+        {
+          "name": "FORMYL_PROJECT",
+          "description": "The project a call uses when it names none"
+        },
+        {
+          "name": "FORMYL_API_URL",
+          "description": "The API",
+          "default": "https://api.formyl.ai"
+        }
+      ]
+    }
+  ]
+}
