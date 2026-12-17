@@ -4,13 +4,13 @@
   "title": "formyl",
   "description": "Observability and evaluation for teams building agents",
   "websiteUrl": "https://formyl.ai/docs/mcp",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "packages": [
     {
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "@formyl/mcp",
-      "version": "0.1.1",
+      "version": "0.1.2",
       "runtimeHint": "npx",
       "transport": { "type": "stdio" },
       "environmentVariables": [
