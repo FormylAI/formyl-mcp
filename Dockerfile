@@ -2,6 +2,6 @@
 # Catalog, Glama). It installs the published npm package, at the version pinned here, and runs it over stdio. In a
 # container there is no CLI sign-in to read: give it FORMYL_API_KEY.
 FROM node:22-slim
-RUN npm install --global --no-audit --no-fund @formyl/mcp@0.3.0 && npm cache clean --force
+RUN npm install --global --no-audit --no-fund @formyl/mcp@0.4.0 && npm cache clean --force
 USER node
 ENTRYPOINT ["formyl-mcp"]
